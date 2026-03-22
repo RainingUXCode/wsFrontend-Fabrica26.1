@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌌 Character Finder - Rick and Morty Explorer
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-000-white?style=for-the-badge&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-First, run the development server:
+A web application designed to explore the vast multiverse of the **Rick and Morty** series. This project consumes the official API and provides a fluid user experience with advanced filtering and a responsive design.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Global Search**: Instantly locate characters by name using the integrated search bar.
+- **Category Filtering**: Refine results by **Species** (Human, Alien, Robot, etc.) and **Status** (Alive, Dead, Unknown).
+- **Full Pagination**: Seamlessly navigate through all 42 pages of data provided by the API.
+- **Immersive Interface**: A custom Hero section featuring gradient text effects.
+- **Responsive Design**: Fully optimized layout for mobile and desktop devices.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tech Stack
 
-## Learn More
+- **[Next.js](https://nextjs.org/)**: React framework for production-grade applications.
+- **[TypeScript](https://www.typescriptlang.org/)**: Static typing for improved safety and scalability.
+- **[Tailwind CSS](https://tailwindcss.com/)**: Utility-first CSS for a "Pixel Perfect" UI.
+- **[Rick and Morty API](https://rickandmortyapi.com/)**: RESTful data source.
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Design System
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The project follows a **Dark Mode** aesthetic, utilizing the contrast between absolute black (`#010201`) and neon green (`#B3FFB8`) to evoke the iconic portal visuals from the show.
